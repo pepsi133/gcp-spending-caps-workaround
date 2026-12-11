@@ -1,0 +1,6 @@
+project         = "my-project"
+billing_account = "000000-AAAAAA-BBBBBB"
+currency        = "USD"
+cap_amount      = "100"
+alert_amount    = "80"
+alert_email     = "billing-alerts@example.com"

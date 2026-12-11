@@ -1,0 +1,47 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.plan
+tfplan
+crash.log
+crash.*.log
+
+# Variable files can hold project ids and billing account ids. Keep the examples.
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Result files of the module and the script
+spend-cap-report/
+report/
+reports/
+plan.json
+ensure.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credential configuration that google-github-actions/auth writes into the workspace.
+gha-creds-*.json
+
+# Credentials, logs and editor files that must never be committed.
+*.log
+*.orig
+*~
+*.pem
+*.key
+*.p12
+*key*.json
+*credentials*.json
+application_default_credentials.json
+token
+*.token
+.env
+.env.*
+.ai_local/
